@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Login</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+      .center {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 60vh;
+      }
+      .box {
+        width: 320px;
+        padding: 20px;
+        border-radius: 6px;
+        background: #fff;
+      }
+      footer {
+        margin-top: auto;
+        text-align: center;
+        padding: 10px 0;
+        background: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="center">
+      <div class="box">
+        <h2>Login</h2>
+        <div method="post" action="/auth/login">
+          <div style="margin-bottom: 10px">
+            <label>Username:</label><br />
+            <input name="username" id="username" style="width: 100%; padding: 6px" />
+          </div>
+          <div style="margin-bottom: 10px">
+            <label>Password:</label><br />
+            <input name="password" id="password" type="password" style="width: 100%; padding: 6px" />
+          </div>
+          <div>
+            <button id="loginBtn" type="button" class="btn btn-primary">Login</button>
+            <button id="registerBtn" type="button" class="btn btn-secondary">Register</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div>23082575D Wong Tsz Ho EIE4432 Lab 4</div>
+      <div id="ts"></div>
+      <script>
+        document.getElementById('ts').textContent = new Date().toLocaleString();
+      </script>
+    </footer>
+    <script src="src/login.js"></script>
+    <script src="users.js"></script>
+    <script src="js/login.js"></script>
+  </body>
+</html>

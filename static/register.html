@@ -1,0 +1,86 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Login</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+      .center {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 80vh;
+      }
+      .box {
+        width: 320px;
+        padding: 20px;
+        border-radius: 6px;
+        background: #fff;
+      }
+      footer {
+        margin-top: auto;
+        text-align: center;
+        padding: 10px 0;
+        background: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="center">
+      <div class="box">
+        <h2>Register</h2>
+        <!-- ONLY replace the form + button + scripts -->
+        <form id="regForm">
+          <div class="mb-3">
+            <label for="username" class="form-label">Username:</label>
+            <input type="text" class="form-control" id="username" name="username" required />
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Password:</label>
+            <input type="password" class="form-control" id="password" name="password" required />
+          </div>
+          <div class="mb-3">
+            <label for="confirmPassword" class="form-label">Confirm Password:</label>
+            <input type="password" class="form-control" id="confirmPassword" name="confirmPassword" required />
+          </div>
+          <div class="mb-3">
+            <label for="role" class="form-label">Choose your role:</label>
+            <select class="form-select" id="role" name="role" required>
+              <option value="" disabled selected>Select your role</option>
+              <option value="student">Student</option>
+              <option value="user">User</option>
+            </select>
+          </div>
+          <div class="d-flex gap-2">
+            <button type="button" id="backBtn" class="btn btn-secondary">Back</button>
+            <button type="button" id="submitBtn" class="btn btn-primary">Register</button>
+          </div>
+        </form>
+
+    <footer class="fixed-bottom">
+      <div>23082575D Wong Tsz Ho EIE4432 Lab 5</div>
+      <div id="ts"></div>
+    </footer>
+
+  <script>document.getElementById('ts').textContent=new Date().toLocaleString();</script>
+  <script>document.getElementById('backBtn').onclick=()=>location.href='/login.html';</script>
+  <script src="/js/register.js"></script>
+  <script src="/src/login.js"></script>
+  </body>
+</html>
